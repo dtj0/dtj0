@@ -23,7 +23,6 @@
       position: relative;
     }
 
-    /* Circuit board background */
     .circuit {
       position: fixed;
       inset: 0;
@@ -50,7 +49,6 @@
       100% { transform: translate(40px, 40px); }
     }
 
-    /* Animated circuit traces */
     .traces {
       position: fixed;
       inset: 0;
@@ -78,7 +76,6 @@
       100% { transform: translateX(100%); opacity: 0; }
     }
 
-    /* Content */
     .container {
       position: relative;
       z-index: 2;
@@ -107,46 +104,41 @@
       font-size: 1.05rem;
     }
 
-    .buttons {
+    .icons {
       display: flex;
-      flex-direction: column;
-      gap: 0.9rem;
+      justify-content: center;
+      gap: 1.5rem;
     }
 
-    a.button {
-      display: block;
-      padding: 1rem 1.5rem;
-      border-radius: 10px;
+    a.icon-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 109, 0, 0.4);
+      transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
       text-decoration: none;
-      font-weight: 500;
-      font-size: 1.05rem;
-      transition: transform 0.15s ease, box-shadow 0.15s ease;
     }
 
-    a.button:hover {
-      transform: translateY(-2px);
+    a.icon-link:hover {
+      transform: translateY(-4px);
+      background: rgba(255, 109, 0, 0.2);
+      box-shadow: 0 0 20px rgba(255, 109, 0, 0.4);
     }
 
-    .linkedin {
-      background: #0a66c2;
-      color: white;
+    a.icon-link svg {
+      width: 32px;
+      height: 32px;
     }
 
-    .linkedin:hover {
-      box-shadow: 0 0 20px rgba(10, 102, 194, 0.5);
-    }
-
-    .credly {
-      background: #ff6d00;
-      color: white;
-    }
-
-    .credly:hover {
-      box-shadow: 0 0 20px rgba(255, 109, 0, 0.6);
-    }
+    .linkedin svg { fill: #0a66c2; }
+    .credly svg { fill: #ff6d00; }
 
     .email {
-      margin-top: 2.2rem;
+      margin-top: 2rem;
       color: #ffb380;
       font-size: 0.95rem;
     }
@@ -175,13 +167,19 @@
     <h1>Devon Jones</h1>
     <p class="subtitle">Connect with me</p>
 
-    <div class="buttons">
-      <a class="button linkedin" href="https://www.linkedin.com/in/devon-jones-0688b3420/" target="_blank" rel="noopener">
-        LinkedIn
+    <div class="icons">
+      <!-- LinkedIn -->
+      <a class="icon-link linkedin" href="https://www.linkedin.com/in/devon-jones-0688b3420/" target="_blank" rel="noopener" title="LinkedIn">
+        <svg viewBox="0 0 24 24">
+          <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+        </svg>
       </a>
 
-      <a class="button credly" href="https://www.credly.com/users/dtj0/badges/credly" target="_blank" rel="noopener">
-        Certifications
+      <!-- Certifications (shield icon) -->
+      <a class="icon-link credly" href="https://www.credly.com/users/dtj0/badges/credly" target="_blank" rel="noopener" title="Certifications">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/>
+        </svg>
       </a>
     </div>
 
